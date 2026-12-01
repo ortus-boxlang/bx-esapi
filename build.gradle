@@ -53,7 +53,7 @@ dependencies {
 
 	// TODO: Review and potentially remove when the next version of esapi is released.  The CVE noted below (CVE-2026-54399) affects the current version of esapi.
 	constraints {
-		implementation( 'org.apache.httpcomponents.core5:httpcore5:5.4.4' ) {
+		implementation( 'org.apache.httpcomponents.core5:httpcore5:5.5' ) {
 			because 'Addresses CVE-2026-54399'
 		}
 		implementation( 'org.apache.httpcomponents.core5:httpcore5-h2:5.4.4' ) {
